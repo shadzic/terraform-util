@@ -1,0 +1,20 @@
+https://www.jetbrains.com/help/pycharm/reformat-and-rearrange-code.html#reformat-on-save
+
+Automatically reformat code on save﻿
+You can configure the IDE to reformat code in modified files automatically when your changes are saved.
+
+Press CtrlAlt
+0S
+ to open settings and then select Tools | Actions on Save.
+
+Enable the Reformat code option.
+
+Additionally, you can configure the way the IDE will reformat your code:
+
+Click Configure scope to specify the patterns of filenames and directories that you want to exclude from reformatting.
+
+From the All file types list, select the types of files in which you want to reformat code.
+
+Select Whole file or Changed lines if your project is under version control.
+
+If you select Changed lines, reformatting will apply only to the lines of code that have been changed locally, but not yet checked in to the repository.
